@@ -14,6 +14,21 @@ using MongoDB, Express.js, React.js and Node.js.
 - Responsive user interface
 - SweetAlert2 notifications
 
+## 📸 Project Screenshots
+
+### Main Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Create Enquiry
+![Create Enquiry](screenshots/create-enquiry.png)
+
+### Edit Enquiry
+![Edit Enquiry](screenshots/edit-enquiry.png)
+
+### Delete Enquiry
+![Delete Enquiry](screenshots/delete-enquiry.png)
+
+
 ## 🛠️ Technology Stack
 
 | Frontend | Backend | Database |
