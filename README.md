@@ -1,43 +1,49 @@
-🚀 MERN Stack User Enquiry Management System
-📌 Overview
-A full-stack web application designed to manage user enquiries efficiently using the MERN stack. The application provides a responsive user interface and REST APIs for creating, viewing, updating and deleting enquiry records.
-✨ Features
-Create and save user enquiries
-Display records dynamically from MongoDB
-Edit and update existing enquiries
-Delete enquiries
-Automatic table refresh
-Form validation and state management
-Responsive user interface
-REST API integration
-🛠️ Technology Stack
-Frontend
-React.js
-Tailwind CSS
-Flowbite React
-Axios
-SweetAlert2
-Vite
-Backend
-Node.js
-Express.js
-REST APIs
-MVC Architecture
-Database
-MongoDB
-Mongoose
-Development Tools
-Visual Studio Code
-MongoDB Compass
-Thunder Client
-Git and GitHub
-🏗️ System Architecture
-React Frontend → Axios → Express REST API → Controller → Mongoose → MongoDB
-📂 Project Structure
+# 🚀 MERN User Enquiry Management System
+
+A full-stack web application for managing user enquiries
+using MongoDB, Express.js, React.js and Node.js.
+
+## 📌 Features
+
+- Create new user enquiries
+- View enquiries dynamically
+- Edit and update existing records
+- Delete enquiries with confirmation
+- Automatic table refresh
+- Form validation
+- Responsive user interface
+- SweetAlert2 notifications
+
+## 🛠️ Technology Stack
+
+| Frontend | Backend | Database |
+|----------|---------|----------|
+| React.js | Node.js | MongoDB |
+| Tailwind CSS | Express.js | Mongoose |
+| Flowbite React | REST APIs | |
+| Axios | MVC Architecture | |
+| SweetAlert2 | | |
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart LR
+    A[React Frontend] --> B[Axios]
+    B --> C[Express REST API]
+    C --> D[Controller]
+    D --> E[Mongoose]
+    E --> F[(MongoDB)]
+```
+
+## 📂 Project Structure
+
+```text
 mern-user-enquiry-system/
 ├── client/
 │   ├── src/
-│   ├── public/
+│   │   ├── App.jsx
+│   │   ├── Enquiry.jsx
+│   │   └── index.css
 │   └── package.json
 ├── server/
 │   ├── App/
@@ -46,40 +52,78 @@ mern-user-enquiry-system/
 │   │   └── routes/
 │   ├── index.js
 │   └── package.json
-└── .gitignore
-⚙️ Installation and Setup
-Clone the repository
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone Repository
+
+```bash
 git clone https://github.com/vish340/mern-user-enquiry-system.git
 cd mern-user-enquiry-system
-Backend Setup
+```
+
+### 2. Backend Setup
+
+```bash
 cd server
 npm install
-Create a .env file inside the server folder:
+```
+
+Create a `.env` file inside the server folder:
+
+```env
 PORT=8000
 DBURL=mongodb://127.0.0.1:27017/userEnquiry
-Ensure MongoDB is running and start the backend:
+```
+
+Ensure MongoDB is running locally.
+
+```bash
 node index.js
-Frontend Setup
-Open another terminal from the project root:
+```
+
+### 3. Frontend Setup
+
+Open another terminal from the project root.
+
+```bash
 cd client
 npm install
 npm run dev
-Open http://localhost:5173 in your browser.
-🔗 API Endpoints
-MethodEndpointDescriptionPOST/api/website/enquiry/insertCreate enquiryGET/api/website/enquiry/listView enquiriesPUT/api/website/enquiry/update/:idUpdate enquiryDELETE/api/website/enquiry/delete/:idDelete enquiry
-📚 Learning Outcomes
-Full-stack MERN development
-React Hooks and state management
-RESTful API development
-MongoDB CRUD operations
-MVC architecture
-Frontend and backend integration
-Git version control
-🔮 Future Enhancements
-JWT authentication
-Admin dashboard
-Search and filtering
-Pagination
-Cloud deployment
-👨‍💻 Developer
+```
+
+Open: http://localhost:5173
+
+## 🔗 REST API Endpoints
+
+| Method | Endpoint | Operation |
+|--------|----------|-----------|
+| POST | /api/website/enquiry/insert | Create |
+| GET | /api/website/enquiry/list | Read |
+| PUT | /api/website/enquiry/update/:id | Update |
+| DELETE | /api/website/enquiry/delete/:id | Delete |
+
+## 📚 Learning Outcomes
+
+- MERN Stack Development
+- React Hooks and State Management
+- REST API Development
+- MongoDB CRUD Operations
+- MVC Architecture
+- Frontend and Backend Integration
+- Git and GitHub Version Control
+
+## 🔮 Future Enhancements
+
+- JWT Authentication
+- Admin Dashboard
+- Search and Filtering
+- Pagination
+- Cloud Deployment
+
+## 👨‍💻 Developer
+
 GitHub: https://github.com/vish340
